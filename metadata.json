@@ -1,0 +1,5 @@
+{
+  "name": "CAMMIMMO",
+  "description": "A modern and dynamic web application for real estate search in Burkina Faso. It allows users to search, filter, compare, and virtually visit properties. It also includes features like user accounts for managing favorites and appointments.",
+  "requestFramePermissions": []
+}
